@@ -1,4 +1,0 @@
-        d sa
-
-
-vamos ver
