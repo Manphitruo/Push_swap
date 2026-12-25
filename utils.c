@@ -12,11 +12,4 @@
 
 #include "push_swap.h"
 
-int	size(int *a)
-{
-	int	size;
-	int	i;
 
-	size = sizeof(a) / sizeof(int);
-	return (size);
-}

@@ -49,5 +49,5 @@ void push_swap(int	*a, int	*b)
 
 int	main(int argc, char *argv[])
 {
-
+	//exclude size from all and get it from the argv
 }

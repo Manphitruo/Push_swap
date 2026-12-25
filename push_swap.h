@@ -16,7 +16,6 @@
 # include <stdlib.h>
 # include <unistd.h>
 
-int		size(int *a);
 void	s(int	*stack, int size);
 void	ss(int	*a, int	*b);
 void	p(int	*take, int	*give);
