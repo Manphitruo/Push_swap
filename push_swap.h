@@ -13,11 +13,13 @@
 #ifndef PUSH_SWAP_H
 # define PUSH_SWAP_H
 
+# include <stdlib.h>
+# include <unistd.h>
+
 int		size(int *a);
-void	sa(int	*a, int size);
-void	sb(int	*b, int size);
+void	s(int	*stack, int size);
 void	ss(int	*a, int	*b, int size_a, int size_b);
-int		pa(int	*a, int	*b, int size_b);
+int		pa(int	*a, int	*b, int size_a, int size_b);
 int		pb(int	*a, int	*b, int size_a);
 void	ra(int	*a, int size);
 void	rb(int	*b, int size);

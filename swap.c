@@ -10,30 +10,19 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-void	sa(int	*a, int size)
+void	s(int	*stack, int size)
 {
 	int	temp;
 
 	if (size < 2)
 		return ;
-	temp = a[0];
-	a[0] = a[1];
-	a[1] = temp;
-}
-
-void	sb(int	*b, int size)
-{
-	int	temp;
-
-	if (size < 2)
-		return ;
-	temp = b[0];
-	b[0] = b[1];
-	b[1] = temp;
+	temp = stack[0];
+	stack[0] = stack[1];
+	stack[1] = temp;
 }
 
 void	ss(int	*a, int	*b, int size_a, int size_b)
 {
-	sa(a, size_a);
-	sb(b, size_b);
+	s(a, size_a);
+	s(b, size_b);
 }

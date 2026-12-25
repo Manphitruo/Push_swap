@@ -15,6 +15,7 @@
 int	size(int *a)
 {
 	int	size;
+	int	i;
 
 	size = sizeof(a) / sizeof(int);
 	return (size);

@@ -33,7 +33,12 @@ float	ft_disorder(int *a)
 	return (errors / pairs);
 }
 
-void push_swap(int	*a)
+void push_swap(int	*a, int	*b)
 {
 
+}
+
+int	main(int argc, char *argv[])
+{
+	
 }
