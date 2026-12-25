@@ -18,14 +18,11 @@
 
 int		size(int *a);
 void	s(int	*stack, int size);
-void	ss(int	*a, int	*b, int size_a, int size_b);
-int		pa(int	*a, int	*b, int size_a, int size_b);
-int		pb(int	*a, int	*b, int size_a);
-void	ra(int	*a, int size);
-void	rb(int	*b, int size);
-void	rr(int	*a, int	*b, int size_a, int size_b);
-void	rra(int	*a, int size);
-void	rrb(int	*b, int size);
-void	rrr(int	*a, int	*b, int size_a, int size_b);
+void	ss(int	*a, int	*b);
+void	p(int	*take, int	*give);
+void	r(int	*stack, int size);
+void	rr(int	*a, int	*b);
+void	reverser(int	*stack, int size);
+void	reverserr(int	*a, int	*b);
 
 #endif

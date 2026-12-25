@@ -10,32 +10,20 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-void	rra(int	*a, int size)
+void	reverser(int	*stack, int size)
 {
 	int	i;
 
 	i = size;
 	while (i > 0)
 	{
-		a[i] = a[i - 1];
+		stack[i] = stack[i - 1];
 		i--;
 	}
 }
 
-void	rrb(int	*b, int size)
+void	reverserr(int	*a, int	*b)
 {
-	int	i;
-
-	i = size;
-	while (i > 0)
-	{
-		b[i] = b[i - 1];
-		i--;
-	}
-}
-
-void	rrr(int	*a, int	*b, int size_a, int size_b)
-{
-	rra(a, size_a);
-	rrb(b, size_b);
+	rr(a, size(a));
+	rr(b, size(b));
 }

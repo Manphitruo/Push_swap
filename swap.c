@@ -21,8 +21,8 @@ void	s(int	*stack, int size)
 	stack[1] = temp;
 }
 
-void	ss(int	*a, int	*b, int size_a, int size_b)
+void	ss(int	*a, int	*b)
 {
-	s(a, size_a);
-	s(b, size_b);
+	s(a, size(a));
+	s(b, size(b));
 }

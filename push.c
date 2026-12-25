@@ -12,35 +12,14 @@
 
 #include "push_swap.h"
 
-int	pa(int	*a, int	*b, int size_a, int size_b)
+void	p(int	*take, int	*give)
 {
-	if (size_b > 0)
+	if (size_give > 0)
 	{
-		size_b--;
-		realloc(a, size(a) + 1);
-		rra(a, size_a);
-		rb(b, size_b);
-		a[0] = b[size(b)];
-		realloc(b, size(b) - 1);
-		return (size_b);
+		realloc(take, size(take) + 1);
+		rr(take, size(take));
+		r(give, size(give));
+		take[0] = give[size(give)];
+		realloc(give, size(give) - 1);
 	}
-}
-
-int	pb(int	*a, int	*b, int size_a, int size_b)
-{
-	if (size_a > 0)
-	{
-		size_a--;
-		realloc(b, size(b) + 1);
-		rrb(b, size_b);
-		ra(a, size_b);
-		b[0] = a[0];
-		return (size_a);
-	}
-		
-		rra(a, size_a);
-		
-		a[0] = b[size(b)];
-		realloc(b, size(b) - 1);
-		return (size_b);
 }

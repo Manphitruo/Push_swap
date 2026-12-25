@@ -10,32 +10,20 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-void	ra(int	*a, int size)
+void	r(int	*stack, int size)
 {
 	int	i;
 
 	i = 0;
 	while (i < size)
 	{
-		a[i] = a[i + 1];
+		stack[i] = stack[i + 1];
 		i++;
 	}
 }
 
-void	rb(int	*b, int size)
+void	rr(int	*a, int	*b)
 {
-	int	i;
-
-	i = 0;
-	while (i < size)
-	{
-		b[i] = b[i + 1];
-		i++;
-	}
-}
-
-void	rr(int	*a, int	*b, int size_a, int size_b)
-{
-	ra(a, size_a);
-	rb(b, size_b);
+	r(a, size(a));
+	r(b, size(b));
 }
