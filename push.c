@@ -14,10 +14,10 @@
 
 void	p(int	*take, int	*give)
 {
-	if (size_give > 0)
+	if (size(give) > 0)
 	{
 		realloc(take, size(take) + 1);
-		rr(take, size(take));
+		reverser(take, size(take));
 		r(give, size(give));
 		take[0] = give[size(give)];
 		realloc(give, size(give) - 1);

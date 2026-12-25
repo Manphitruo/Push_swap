@@ -20,8 +20,10 @@ void	simple(int	*a, int	*b)
 	i = 0;
 	while(i < size(a))
 	{
-		key = a[i + 1];
-		if (a[i] > key)
+		key = a[1];
+		if (a[0] > key)
 			sa(a);
+		r(a, size(a));
+		i++;
 	}
 }
